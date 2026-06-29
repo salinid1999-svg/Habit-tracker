@@ -1,0 +1,6 @@
+{
+  "name": "AI Productivity Companion",
+  "description": "An AI-powered productivity dashboard featuring Active Deadlines, daily Mood Check-Ins with AI, Neurological Streaks trackers, and full light/dark mode compatibility.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
